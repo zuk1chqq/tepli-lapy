@@ -1,0 +1,47 @@
+/* Дизайн-специфікація сайту «Теплі лапи»: кольори, шрифти, відступи */
+:root {
+    /* кольори */
+    --color-bg: #FAF6EF;        /* тло сторінки */
+    --color-surface: #FFFFFF;   /* тло шапки та карток */
+    --color-text: #2B2621;      /* заголовки та основний текст */
+    --color-accent: #A8432A;    /* кнопки, активні посилання */
+    --color-accent-dark: #8A3520; /* кнопка під час наведення */
+    --color-muted: #6E645A;     /* описи, підписи */
+    --color-line: #E4DCD0;      /* межі та розділювачі */
+
+    /* шрифти */
+    --font-title: 'Alegreya', Georgia, serif;
+    --font-body: 'Rubik', Arial, sans-serif;
+
+    /* шкала кеглів */
+    --fs-h1: 44px;
+    --fs-h2: 32px;
+    --fs-h3: 24px;
+    --fs-lead: 18px;
+    --fs-body: 16px;
+    --fs-small: 14px;
+
+    /* відступи: усі кратні кроку 8 px */
+    --step: 8px;
+    --space-1: 8px;
+    --space-2: 16px;
+    --space-3: 24px;
+    --space-4: 32px;
+    --space-6: 48px;
+    --space-8: 64px;
+
+    /* розміри */
+    --container: 1160px;
+    --text-width: 34em;
+    --image-width: 720px;       /* ширина фото в банері */
+    --radius: 4px;
+    --border: 1px;
+    --border-thick: 2px;        /* підкреслення пункту меню, рамка фокуса */
+    --focus-offset: 4px;
+    --lift: -3px;               /* підйом кнопки при наведенні */
+
+    /* рух */
+    --duration: 0.2s;
+    --duration-appear: 0.6s;
+    --delay: 0.15s;
+}
