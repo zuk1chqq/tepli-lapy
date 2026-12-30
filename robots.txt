@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://zuk1chqq.github.io/tepli-lapy/sitemap.xml
